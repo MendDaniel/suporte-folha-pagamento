@@ -60,8 +60,6 @@ Vale ressaltar que caso houver dúvidas, temos uma equipe de suporte na íntegra
 </h3>
 
 <h3>
-
-    <h3>
 <details>
 <summary>Solicitar Conexão Remota para o cliente</summary>
 
@@ -83,22 +81,6 @@ Por favor, confirme sua autorização copiando a frase abaixo e colando com a si
 
 <p><a href="conexao.txt" download="conexao.txt">Baixar Texto Padrão</a></p>
 
-</details>
-</h3>
-<details>
-<summary>Solicitar Conexão Remota para o cliente</summary>
-
-<font size = '3'>Prezado(a) [usuario]!
-
-Obrigado(a) por seu contato. 
-
-Conforme contato telefônico informamos que Para dar continuidade ao atendimento, será necessário abrir um acesso remoto ao seu equipamento para acesso visual.
-
-Por favor, confirme sua autorização copiando a frase abaixo e colando com a situação ""Aguardando Resposta do Suporte"" para que possamos prosseguir com o acesso remoto devidamente supervisionado por você.
-<hr><p style='margin-left: 30px;'><font color = 'green'>
-<b><u>Olá! Autorizo a conexão em meu equipamento para acesso visual.</u></b></p></font><hr>
-</font>
-<p><a href="conexao.txt" download="conexao.txt">Baixar Texto Padrão</a></p>
 </details>
 </h3>
 
