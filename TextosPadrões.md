@@ -71,8 +71,7 @@ Conforme contato telefônico informamos que Para dar continuidade ao atendimento
 
 Por favor, confirme sua autorização copiando a frase abaixo e colando com a situação ""Aguardando Resposta do Suporte"" para que possamos prosseguir com o acesso remoto devidamente supervisionado por você.
 <hr><p style='margin-left: 30px;'><font color = 'green'>
-<b><u>Olá! Autorizo a conexão em meu equipamento para acesso visual.</u></b></p></font>
-
+<b><u>Olá! Autorizo a conexão em meu equipamento para acesso visual.</u></b></p></font><hr>
 </font>
 
 
