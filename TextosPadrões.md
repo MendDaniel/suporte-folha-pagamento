@@ -73,7 +73,6 @@ Por favor, confirme sua autorização copiando a frase abaixo e colando com a si
 <hr><p style='margin-left: 30px;'><font color = 'green'>
 <b><u>Olá! Autorizo a conexão em meu equipamento para acesso visual.</u></b></p></font><hr>
 </font>
-</h3>
 <p><a href="conexao.txt" download="conexao.txt">Baixar Texto Padrão</a></p>
 </details>
 </h3>
